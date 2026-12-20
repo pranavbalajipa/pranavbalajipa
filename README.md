@@ -1,38 +1,36 @@
-# SOC Investigations
+# Hi, I'm Pranav Balaji P A
 
-Public notes from my SOC practice. Each write-up takes one alert from a practice lab and covers:
+BCA graduate (2025) based in Chennai, India. I'm working towards my first role as a SOC Analyst (L1) / Security Analyst.
 
-- what triggered it
-- what I checked, and in what order
-- what I ruled out and why
-- my decision (benign, needs more data, or escalate)
-- the handover note I would send to L2
+I learn best by writing things down, so this GitHub is my public notebook: alert-triage write-ups, Splunk practice searches and notes from the labs I work through. Everything here is from practice labs or my own study — no real company data.
 
-All work is done in practice labs I own or am authorised to use. No real company data, live IPs or real usernames are included. Addresses use documentation ranges and usernames are made up.
+## What I'm building
 
-## Write-ups
+| Repo | What's in it |
+|---|---|
+| [soc-investigations](https://github.com/pranavbalajipa/soc-investigations) | One write-up per alert from my SOC practice: what triggered it, what I checked, what I ruled out, and my decision (close or escalate). |
+| [splunk-soc-practice](https://github.com/pranavbalajipa/splunk-soc-practice) | Basic SPL searches I've practised for common SOC scenarios like failed logons, brute force and suspicious PowerShell. |
 
-| # | Alert | Status |
-|---|-------|--------|
-| 01 | Phishing email — external sender, suspicious URL | [Done](writeups/01-phishing-email-triage.md) |
-| 02 | Failed logins then a successful login | Planned |
-| 03 | Internal port scan — authorised scanner or not? | Planned |
-| 04 | Word spawns PowerShell — process tree | Planned |
-| 05 | Large outbound transfer at night — backup or exfil? | Planned |
+## Background
 
-Only write-ups marked **Done** are finished notes. The rest are queued practice.
+- **BCA (Computer Applications)** — JHA Agarsen College, University of Madras (2022–2025)
+- **Analyst Trainee** — Cognizant, Chennai (Jul 2026 – Nov 2026)
+- **Cyber Security programme (3 months)** — FITA Academy, Chennai (completed Dec 2025)
 
-## How each write-up is structured
+## Courses and certificates
 
-1. The signal — what triggered the alert
-2. What I checked, in order
-3. What I ruled out
-4. Decision — one line of reasoning
-5. Handover note — what I would send to L2 if I escalate
-6. What I would do differently
+- Splunk Core Certified User: Master Expertise from Scratch — Udemy course (Mar 2026)
+- Cyber Security — FITA Academy (Dec 2025)
+- ChatGPT Solutions Practitioner — OpenAI (Aug 2026)
+- Build with Gemini — Google Cloud (Sep 2026)
+- AI Tools & Claude Workshop — be10X (Sep 2026)
 
-The template is in [TEMPLATE.md](TEMPLATE.md). Finished write-ups go in `writeups/`.
+## Skills I use in practice labs
 
-## Tools
+Splunk (basic SPL) · Windows Event Logs · Linux logs · Networking (TCP/IP, DNS, subnetting) · Incident response (NIST SP 800-61) · MITRE ATT&CK · OpenVAS · SOC alert triage
 
-Splunk · Windows Event Viewer · LetsDefend
+## Links
+
+- Portfolio: https://pranavbalajipa.github.io
+- LinkedIn: https://www.linkedin.com/in/pranavbalaji17
+- Email: pranavbalajipavalan@gmail.com
